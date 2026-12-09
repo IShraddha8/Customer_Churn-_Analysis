@@ -1,0 +1,141 @@
+{
+  "selected_model": "Random Forest",
+  "benchmark_with_cumulative_totals": {
+    "cv_roc_auc": 0.9029,
+    "share_of_joined_flagged": 0.934
+  },
+  "joined_expected_churn_rate_calibrated": 0.429,
+  "split": "stratified 80/20, random_state=42",
+  "train_rows": 4805,
+  "test_rows": 1202,
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.8798,
+      "cv_roc_auc_std": 0.012,
+      "test_roc_auc": 0.8714,
+      "test_pr_auc": 0.758,
+      "accuracy": 0.7754,
+      "precision": 0.5778,
+      "recall": 0.8242,
+      "f1": 0.6793
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8816,
+      "cv_roc_auc_std": 0.0106,
+      "test_roc_auc": 0.8727,
+      "test_pr_auc": 0.7483,
+      "accuracy": 0.8012,
+      "precision": 0.625,
+      "recall": 0.7781,
+      "f1": 0.6932
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_roc_auc_mean": 0.8807,
+      "cv_roc_auc_std": 0.0115,
+      "test_roc_auc": 0.8767,
+      "test_pr_auc": 0.7696,
+      "accuracy": 0.7995,
+      "precision": 0.6173,
+      "recall": 0.804,
+      "f1": 0.6984
+    }
+  ],
+  "top_features": {
+    "Contract": 0.2363,
+    "Value_Deal": 0.0164,
+    "Online_Security": 0.0119,
+    "Premium_Support": 0.0073,
+    "Age": 0.0061,
+    "Payment_Method": 0.0049,
+    "Internet_Type": 0.0039,
+    "Online_Backup": 0.0031,
+    "Paperless_Billing": 0.0026,
+    "Streaming_Music": 0.0013
+  },
+  "features_used": [
+    "Gender",
+    "Age",
+    "Married",
+    "State",
+    "Number_of_Referrals",
+    "Tenure_in_Months",
+    "Value_Deal",
+    "Phone_Service",
+    "Multiple_Lines",
+    "Internet_Service",
+    "Internet_Type",
+    "Online_Security",
+    "Online_Backup",
+    "Device_Protection_Plan",
+    "Premium_Support",
+    "Streaming_TV",
+    "Streaming_Movies",
+    "Streaming_Music",
+    "Unlimited_Data",
+    "Contract",
+    "Paperless_Billing",
+    "Payment_Method",
+    "Monthly_Charge"
+  ],
+  "joined_scoring": {
+    "customers": 411,
+    "flagged_at_threshold": 250,
+    "tiers": {
+      "Critical": 61,
+      "High": 189,
+      "Medium": 118,
+      "Low": 43
+    },
+    "monthly_recurring_charge_of_flagged": 12244.4
+  },
+  "threshold_table": [
+    {
+      "threshold": 0.1,
+      "precision": 0.373,
+      "recall": 0.968
+    },
+    {
+      "threshold": 0.2,
+      "precision": 0.446,
+      "recall": 0.951
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.5,
+      "recall": 0.902
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.565,
+      "recall": 0.836
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.625,
+      "recall": 0.778
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.69,
+      "recall": 0.692
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.777,
+      "recall": 0.553
+    },
+    {
+      "threshold": 0.8,
+      "precision": 0.836,
+      "recall": 0.337
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.952,
+      "recall": 0.115
+    }
+  ]
+}
