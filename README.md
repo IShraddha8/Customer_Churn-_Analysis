@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # 📉 Customer Churn Analysis & Prediction
 
@@ -24,7 +24,7 @@ An end-to-end analytics project: SQL · Python · Machine Learning · Dashboard
 
 <sub>Click any image in this README to open it full size.</sub>
 
-</div>
+
 
 ---
 
@@ -364,3 +364,5 @@ A simple, explainable model ranks customers well (ROC-AUC ≈ 0.88). The busines
 If you found this project useful, feel free to ⭐ the repo. Feedback and suggestions are welcome via [issues](https://github.com/IShraddha8/Customer_Churn-_Analysis/issues).
 
 <div align="right"><a href="#-table-of-contents">↑ back to top</a></div>
+
+
