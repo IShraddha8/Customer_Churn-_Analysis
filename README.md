@@ -357,12 +357,11 @@ A simple, explainable model ranks customers well (ROC-AUC ≈ 0.88). The busines
 
 ## 👤 Author
 
-**IShraddha8**: Data Analyst portfolio project
+**IShraddha8**
 
 [![GitHub](https://img.shields.io/badge/GitHub-IShraddha8-181717?logo=github)](https://github.com/IShraddha8)
 
-If you found this project useful, feel free to ⭐ the repo. Feedback and suggestions are welcome via [issues](https://github.com/IShraddha8/Customer_Churn-_Analysis/issues).
 
-<div align="right"><a href="#-table-of-contents">↑ back to top</a></div>
+
 
 
